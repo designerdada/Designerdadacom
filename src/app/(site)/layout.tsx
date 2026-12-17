@@ -55,6 +55,7 @@ export default function SiteLayout({ children }: { children: ReactNode }) {
 				data-website-id='7f8ad883-9255-44a6-8863-a8ce9bac7e8f'
 				strategy='afterInteractive'
 			/>
+			<Script src='https://eu.pagecount.ai/script.js' data-domain='designerdada.com' strategy='afterInteractive' />
 			<Analytics />
 		</>
 	);
